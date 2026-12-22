@@ -4,7 +4,7 @@
 Built a machine learning-based phishing website detection system after completing IBM's Cybersecurity Essentials course.
 
 ## 🏆 Key Achievements
-- **100% Accuracy**: ML model achieves perfect classification
+- **95% Accuracy**: ML model achieves 95% classification accuracy on 1,000 URLs
 - **Real-time Detection**: Web interface for instant URL analysis
 - **Dual Detection**: ML + heuristic fallback system
 - **IBM Certified**: Applied concepts from completed course
@@ -17,7 +17,7 @@ Built a machine learning-based phishing website detection system after completin
 
 ## 📊 Model Performance
 - **Algorithm**: Random Forest
-- **Accuracy**: 100% on test data
+- **Accuracy**: 95% on test data
 - **Key Features**: URL length, dashes in domain, HTTPS usage
 - **Training Data**: Balanced dataset of safe/phishing URLs
 
